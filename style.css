@@ -1,0 +1,14 @@
+
+:root{color-scheme:light;--ink:#30212c;--muted:#5f4b57;--rose:#9e2457;--blush:#fcebf2;--line:#ebd8e1}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#fff;font:1rem/1.62 system-ui,sans-serif}
+.wrap{width:min(1060px,calc(100% - 36px));margin:auto}a{color:var(--rose);text-underline-offset:3px}
+header{border-bottom:1px solid var(--line)}header .wrap,footer .wrap{display:flex;justify-content:space-between;gap:18px;align-items:center;flex-wrap:wrap;padding-block:17px}
+.brand{color:var(--ink);font-weight:750;text-decoration:none}nav{display:flex;flex-wrap:wrap;gap:8px 20px}nav a{text-decoration:none;color:var(--muted)}nav [aria-current]{color:var(--rose);font-weight:750;text-decoration:underline}
+main{padding-block:32px 64px;min-height:73vh}.hero{background:var(--blush);padding:clamp(24px,5vw,60px);border-radius:22px}
+h1,h2,h3{line-height:1.13;letter-spacing:-.023em}h1{font-size:clamp(2.35rem,6vw,4.65rem);margin:0 0 18px;max-width:16ch}h2{font-size:clamp(1.45rem,3.2vw,2.2rem)}p{max-width:68ch}.lead{font-size:1.15rem;color:var(--muted)}
+.button{display:inline-block;border:1px solid var(--rose);border-radius:10px;background:var(--rose);color:white;padding:9px 15px;text-decoration:none;font-weight:650}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin:22px 0}
+.card,details{border:1px solid var(--line);border-radius:13px;padding:17px}.card h3{margin-top:0}.card p{color:var(--muted)}summary{cursor:pointer}
+.steps{display:flex;gap:12px;flex-wrap:wrap;padding:0;list-style:none}.steps li{background:var(--blush);padding:15px 22px;border-radius:10px;font-weight:700}.steps li::marker{content:''}
+iframe,video{width:100%;max-width:820px;display:block;border:1px solid var(--line);border-radius:12px}video{aspect-ratio:16/9}iframe{height:480px}footer{background:var(--blush);color:var(--muted)}table{border-collapse:collapse;width:min(100%,620px)}td,th{text-align:left;padding:8px 14px;border:1px solid var(--line)}th{background:var(--blush)}
+:focus-visible{outline:3px solid var(--rose);outline-offset:4px}
